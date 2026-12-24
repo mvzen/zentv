@@ -20,7 +20,7 @@ export const videos: Video[] = [
     {
         slug: 'cam1996',
         title: 'Caméscope 1996',
-        info: 'Saint-Aubin & Dinard',
+        info: 'Saint-Aubin, Dinard & La Roche aux Fées',
         type: 'asset',
         src: getVideoUrl('cam1996'),
         thumbnail: getThumbnailUrl('cam1996'),
@@ -104,6 +104,16 @@ export const videos: Video[] = [
         type: 'asset',
         src: getVideoUrl('10minside'),
         thumbnail: getThumbnailUrl('10minside'),
+        createdBy: 'Mark',
+        createdAt: 2026
+    },
+    {
+        slug: 'cam2026',
+        title: 'Caméscope 2026',
+        info: 'La Roche aux Fées',
+        type: 'asset',
+        src: getVideoUrl('cam2026'),
+        thumbnail: getThumbnailUrl('cam2026'),
         createdBy: 'Mark',
         createdAt: 2026
     },
